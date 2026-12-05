@@ -4,7 +4,7 @@
 
 **Optional RGB lighting and physical-button expansion for RB-Pirate**
 
-[![RGB LEDs: 16× SK6812](https://img.shields.io/badge/RGB%20LEDs-16%C3%97%20SK6812-c51a4a?style=flat-square)](#hardware-features)
+[![RGB LEDs: 14× SK6812](https://img.shields.io/badge/RGB%20LEDs-14%C3%97%20SK6812-c51a4a?style=flat-square)](#hardware-features)
 [![PCB: 2 layers](https://img.shields.io/badge/PCB-2%20layers-2f855a?style=flat-square)](#hardware-features)
 [![Designed with KiCad 10](https://img.shields.io/badge/KiCad-10-314cb0?style=flat-square)](https://www.kicad.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f5c518?style=flat-square)](LICENSE)
@@ -43,13 +43,13 @@ Open the base-board and HAT schematics together before connecting the boards. Fi
   </tr>
   <tr>
     <td><img src="img/top.png" alt="Top of the revised PCB with the central button and four M2 mounting holes"></td>
-    <td><img src="img/bottom.png" alt="Bottom of the revised PCB showing the four plated M2 mounting pads"></td>
+    <td><img src="img/bottom.png" alt="Bottom of the revised PCB showing 14 side-facing RGB LEDs and four plated M2 mounting pads"></td>
   </tr>
 </table>
 
 ## Hardware features
 
-- 16 individually addressable SK6812 RGB LEDs arranged around the board
+- 14 individually addressable SK6812 RGB LEDs arranged around the board
 - Side-facing LEDs for perimeter lighting and visual effects
 - One 100 nF local decoupling capacitor for each RGB LED
 - Large central momentary push button
@@ -78,8 +78,8 @@ The four M2 mounting pads replace the J1 connector and carry the signals between
 |:---:|---|---|
 | H1 | RGB_IN | Serial data input for the SK6812 LED chain |
 | H2 | BUTTON | User-button signal to RB-Pirate |
-| H3 | VDD | Power input for the HAT |
-| H4 | GND | Ground |
+| H3 | GND | Ground |
+| H4 | VDD | Power input for the HAT |
 
 > [!NOTE]
 > Power off RB-Pirate before installing or removing the HAT. Match each mounting
