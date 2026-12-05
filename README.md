@@ -38,12 +38,12 @@ Open the base-board and HAT schematics together before connecting the boards. Fi
 
 <table>
   <tr>
-    <th width="50%">Top</th>
-    <th width="50%">Bottom</th>
+    <th width="50%">Top (component side)</th>
+    <th width="50%">Bottom (mounting side)</th>
   </tr>
   <tr>
-    <td><img src="img/top.png" alt="Top side of the RB-Pirate RGB and Button HAT"></td>
-    <td><img src="img/bottom.png" alt="Bottom side of the RB-Pirate RGB and Button HAT"></td>
+    <td><img src="img/top.png" alt="Top of the revised PCB with the central button and four M2 mounting holes"></td>
+    <td><img src="img/bottom.png" alt="Bottom of the revised PCB showing the four plated M2 mounting pads"></td>
   </tr>
 </table>
 
@@ -54,8 +54,7 @@ Open the base-board and HAT schematics together before connecting the boards. Fi
 - One 100 nF local decoupling capacitor for each RGB LED
 - Large central momentary push button
 - Dedicated RGB data and button signals
-- Compact four-pin, 2.54 mm SMD connection to RB-Pirate
-- Four mounting holes for mechanical alignment
+- Four plated 2.2 mm holes for M2 screws that secure the HAT and carry its electrical connections
 - Two-layer, 1.6 mm PCB
 - KiCad 10 schematic and PCB design files
 
@@ -71,20 +70,20 @@ the HAT provides:
 - Physical escape and mode-control input
 - Scriptable button input for automation and custom workflows
 
-## Connector pinout
+## Mounting connections
 
-The HAT connects to RB-Pirate through connector **J1**.
+The four M2 mounting pads replace the J1 connector and carry the signals between the HAT and RB-Pirate.
 
-| Pin | Signal | Description |
+| Mounting pad | Signal | Description |
 |:---:|---|---|
-| 1 | RGB_IN | Serial data input for the SK6812 LED chain |
-| 2 | BUTTON | User-button signal to RB-Pirate |
-| 3 | VDD / VUSB | Power input for the HAT |
-| 4 | GND | Ground |
+| H1 | RGB_IN | Serial data input for the SK6812 LED chain |
+| H2 | BUTTON | User-button signal to RB-Pirate |
+| H3 | VDD | Power input for the HAT |
+| H4 | GND | Ground |
 
 > [!NOTE]
-> Power off RB-Pirate before installing or removing the HAT. Check connector
-> orientation and pin alignment before applying power.
+> Power off RB-Pirate before installing or removing the HAT. Match each mounting
+> pad to its corresponding signal on the base board before applying power.
 
 ## Related projects
 
