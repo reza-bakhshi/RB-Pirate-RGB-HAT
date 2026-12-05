@@ -38,8 +38,8 @@ Open the base-board and HAT schematics together before connecting the boards. Fi
 
 <table>
   <tr>
-    <th width="50%">Top (component side)</th>
-    <th width="50%">Bottom (mounting side)</th>
+    <th width="50%">Top</th>
+    <th width="50%">Bottom</th>
   </tr>
   <tr>
     <td><img src="img/top.png" alt="Top of the revised PCB with the central button and four M2 mounting holes"></td>
